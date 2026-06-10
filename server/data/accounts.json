@@ -1,0 +1,296 @@
+{
+  "pilota77295": {
+    "username": "pilotA77295",
+    "salt": "8c15b14b7f170e21fd07a2a8f0169560",
+    "hash": "8ec116d228a9c3aa9646e9b6aca129edcac6930196cf1c96e4bff9d4c0b9cfe8e69711df2885a219b4361723a1a90e0bbe199452281da62023cd532d47fcfbc7",
+    "credits": 700,
+    "owned": [
+      "std_head",
+      "std_torso",
+      "std_arms",
+      "std_legs",
+      "std_pack",
+      "beam_rifle",
+      "beam_saber",
+      "machine_gun"
+    ],
+    "loadout": {
+      "head": "std_head",
+      "torso": "std_torso",
+      "arms": "std_arms",
+      "legs": "std_legs",
+      "backpack": "std_pack",
+      "ranged": "machine_gun",
+      "melee": "beam_saber"
+    },
+    "colors": {
+      "primary": "#ff0000",
+      "secondary": "#00ff00",
+      "accent": "#0000ff"
+    },
+    "wins": 0,
+    "losses": 0,
+    "lastPracticeRewardAt": 0
+  },
+  "pilotb77295": {
+    "username": "pilotB77295",
+    "salt": "cfad12b5ea8dff2e6f1af1d955b70b80",
+    "hash": "a283cd9068b7a6db352139b0497da8e7617874bd6764072286ba23ce62a4dd1813d00c80ae2526acd44b9d8324279f9e8fc0263c29123bec06466cb7a536f0d6",
+    "credits": 1500,
+    "owned": [
+      "std_head",
+      "std_torso",
+      "std_arms",
+      "std_legs",
+      "std_pack",
+      "beam_rifle",
+      "beam_saber"
+    ],
+    "loadout": {
+      "head": "std_head",
+      "torso": "std_torso",
+      "arms": "std_arms",
+      "legs": "std_legs",
+      "backpack": "std_pack",
+      "ranged": "beam_rifle",
+      "melee": "beam_saber"
+    },
+    "colors": {
+      "primary": "#e8e8ee",
+      "secondary": "#2b4fd8",
+      "accent": "#d8262b"
+    },
+    "wins": 0,
+    "losses": 0,
+    "lastPracticeRewardAt": 0
+  },
+  "pilota16243": {
+    "username": "pilotA16243",
+    "salt": "7239a6e0788b474640b0608c5d233f98",
+    "hash": "13f5c15dc2d320d9507ec391487f08c29028d90ba9b60d25c8b0c5ecace3e731335454d9743e970e7de38e3434edd103cc3780c4a39ae8341f4b444bf3f3ccf4",
+    "credits": 1187,
+    "owned": [
+      "std_head",
+      "std_torso",
+      "std_arms",
+      "std_legs",
+      "std_pack",
+      "beam_rifle",
+      "beam_saber",
+      "machine_gun"
+    ],
+    "loadout": {
+      "head": "std_head",
+      "torso": "std_torso",
+      "arms": "std_arms",
+      "legs": "std_legs",
+      "backpack": "std_pack",
+      "ranged": "machine_gun",
+      "melee": "beam_saber"
+    },
+    "colors": {
+      "primary": "#ff0000",
+      "secondary": "#00ff00",
+      "accent": "#0000ff"
+    },
+    "wins": 1,
+    "losses": 0,
+    "lastPracticeRewardAt": 0
+  },
+  "pilotb16243": {
+    "username": "pilotB16243",
+    "salt": "0e7176fb8b2fa5ed3819b0aeb3fed51b",
+    "hash": "c52f99603037ab6364f4e4c6ca23bce299c4dbe9fdf49c95ca687a858c06eb9e6d5a1c97c3e7e640def9a416b1becb08f2f90d434d11f474a2e069b3126e4cde",
+    "credits": 1750,
+    "owned": [
+      "std_head",
+      "std_torso",
+      "std_arms",
+      "std_legs",
+      "std_pack",
+      "beam_rifle",
+      "beam_saber"
+    ],
+    "loadout": {
+      "head": "std_head",
+      "torso": "std_torso",
+      "arms": "std_arms",
+      "legs": "std_legs",
+      "backpack": "std_pack",
+      "ranged": "beam_rifle",
+      "melee": "beam_saber"
+    },
+    "colors": {
+      "primary": "#e8e8ee",
+      "secondary": "#2b4fd8",
+      "accent": "#d8262b"
+    },
+    "wins": 0,
+    "losses": 1,
+    "lastPracticeRewardAt": 1781061732519
+  },
+  "browser17426": {
+    "username": "browser17426",
+    "salt": "cd62f13ff01e5af46acbd983090387c8",
+    "hash": "68f732b45e9fdbe805dfd596c2d1242c1976f97886846c8fe04af5082298b741d3fab62168f5a58ac6d8d330a46d8ded53edceffd0d68d579516644ba34886aa",
+    "credits": 100,
+    "owned": [
+      "std_head",
+      "std_torso",
+      "std_arms",
+      "std_legs",
+      "std_pack",
+      "beam_rifle",
+      "beam_saber",
+      "fortress_torso"
+    ],
+    "loadout": {
+      "head": "std_head",
+      "torso": "fortress_torso",
+      "arms": "std_arms",
+      "legs": "std_legs",
+      "backpack": "std_pack",
+      "ranged": "beam_rifle",
+      "melee": "beam_saber"
+    },
+    "colors": {
+      "primary": "#e8e8ee",
+      "secondary": "#cc2244",
+      "accent": "#d8262b"
+    },
+    "wins": 0,
+    "losses": 0,
+    "lastPracticeRewardAt": 0
+  },
+  "browser8725": {
+    "username": "browser8725",
+    "salt": "f16dd4c7cba4aa536fb726fb2c605f27",
+    "hash": "75f38ad95ee570694fdfdfdb86734535928da231a84a886a9c5de09d3c6e11757609a7d93e0a77f309e33a4fc925b562c701b2e6ec76ae0815d60b95241dd303",
+    "credits": 100,
+    "owned": [
+      "std_head",
+      "std_torso",
+      "std_arms",
+      "std_legs",
+      "std_pack",
+      "beam_rifle",
+      "beam_saber",
+      "fortress_torso"
+    ],
+    "loadout": {
+      "head": "std_head",
+      "torso": "fortress_torso",
+      "arms": "std_arms",
+      "legs": "std_legs",
+      "backpack": "std_pack",
+      "ranged": "beam_rifle",
+      "melee": "beam_saber"
+    },
+    "colors": {
+      "primary": "#e8e8ee",
+      "secondary": "#cc2244",
+      "accent": "#d8262b"
+    },
+    "wins": 0,
+    "losses": 0,
+    "lastPracticeRewardAt": 0
+  },
+  "ace91379": {
+    "username": "ace91379",
+    "salt": "1dc65a605f76bd7f5b06e9241fa6309f",
+    "hash": "3b358b4bc8856c6665165f16faa1af657cb48a0ad8f435c6903aebfd889fcd4817bd5d8fe579e2c9b536d6adbc5a9fd452b63878e6afb63858962bedfd248f96",
+    "credits": 1973,
+    "owned": [
+      "std_head",
+      "std_torso",
+      "std_arms",
+      "std_legs",
+      "std_pack",
+      "beam_rifle",
+      "beam_saber"
+    ],
+    "loadout": {
+      "head": "std_head",
+      "torso": "std_torso",
+      "arms": "std_arms",
+      "legs": "std_legs",
+      "backpack": "std_pack",
+      "ranged": "beam_rifle",
+      "melee": "beam_saber"
+    },
+    "colors": {
+      "primary": "#e8e8ee",
+      "secondary": "#2b4fd8",
+      "accent": "#d8262b"
+    },
+    "wins": 1,
+    "losses": 0,
+    "lastPracticeRewardAt": 0
+  },
+  "rookie91379": {
+    "username": "rookie91379",
+    "salt": "abd528a2a7c45b1eb40885c40541c125",
+    "hash": "ccdfc52e27cc8af451c5f2f326432ad3e3f0a68b5056b437acd0c7577e351ac32722e3e56049d820c8ff4bfb7e52d55a6c6499cb78eb3c0cf6f241b1f86d6b98",
+    "credits": 1697,
+    "owned": [
+      "std_head",
+      "std_torso",
+      "std_arms",
+      "std_legs",
+      "std_pack",
+      "beam_rifle",
+      "beam_saber"
+    ],
+    "loadout": {
+      "head": "std_head",
+      "torso": "std_torso",
+      "arms": "std_arms",
+      "legs": "std_legs",
+      "backpack": "std_pack",
+      "ranged": "beam_rifle",
+      "melee": "beam_saber"
+    },
+    "colors": {
+      "primary": "#e8e8ee",
+      "secondary": "#2b4fd8",
+      "accent": "#d8262b"
+    },
+    "wins": 0,
+    "losses": 1,
+    "lastPracticeRewardAt": 0
+  },
+  "corey": {
+    "username": "Corey",
+    "salt": "5d099056a2bbe9e5874715abff5210ff",
+    "hash": "ecef1916a2fc81a077dd3f4bbb20eb9c480cbe7f58fbc1d704f3251267f17073f401da9c18bb544f8fc961fcd9c562bdef0f93306ca479ea2b93a10bab8461f3",
+    "credits": 672,
+    "owned": [
+      "std_head",
+      "std_torso",
+      "std_arms",
+      "std_legs",
+      "std_pack",
+      "beam_rifle",
+      "beam_saber",
+      "twin_pack",
+      "heavy_head"
+    ],
+    "loadout": {
+      "head": "heavy_head",
+      "torso": "std_torso",
+      "arms": "std_arms",
+      "legs": "std_legs",
+      "backpack": "twin_pack",
+      "ranged": "beam_rifle",
+      "melee": "beam_saber"
+    },
+    "colors": {
+      "primary": "#575757",
+      "secondary": "#2b4fd8",
+      "accent": "#ff7b00"
+    },
+    "wins": 0,
+    "losses": 0,
+    "lastPracticeRewardAt": 1781062660954
+  }
+}

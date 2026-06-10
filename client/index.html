@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MECH FIGHTER</title>
+  <link rel="icon" href="data:," />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    { "imports": { "three": "/vendor/three.module.js" } }
+  </script>
+</head>
+<body>
+
+  <!-- LOGIN -->
+  <section id="screen-login" class="screen">
+    <div class="login-box">
+      <h1 class="game-title">MECH<span>FIGHTER</span></h1>
+      <p class="tagline">ONLINE 1v1 MOBILE SUIT ARENA</p>
+      <input id="login-username" type="text" placeholder="PILOT NAME" maxlength="16" autocomplete="username" />
+      <input id="login-password" type="password" placeholder="PASSWORD" autocomplete="current-password" />
+      <div class="login-buttons">
+        <button id="btn-login" class="btn btn-primary">LOG IN</button>
+        <button id="btn-register" class="btn">REGISTER</button>
+      </div>
+      <p id="login-error" class="error-text"></p>
+      <p id="conn-status" class="muted-text"></p>
+    </div>
+  </section>
+
+  <!-- HANGAR -->
+  <section id="screen-hangar" class="screen hidden">
+    <header class="hangar-header">
+      <h2 class="hangar-title">HANGAR</h2>
+      <div class="pilot-info">
+        <span id="pilot-name"></span>
+        <span id="pilot-record"></span>
+        <span class="credits">⬡ <span id="pilot-credits">0</span></span>
+      </div>
+    </header>
+    <div class="hangar-body">
+      <aside class="panel slot-panel">
+        <h3>PARTS</h3>
+        <div id="slot-list"></div>
+        <h3>PAINT</h3>
+        <div class="color-row">
+          <label>MAIN<input id="color-primary" type="color" /></label>
+          <label>SUB<input id="color-secondary" type="color" /></label>
+          <label>TRIM<input id="color-accent" type="color" /></label>
+        </div>
+      </aside>
+      <div class="hangar-center">
+        <canvas id="hangar-canvas"></canvas>
+        <div class="hangar-actions">
+          <button id="btn-find-match" class="btn btn-primary btn-big">FIND MATCH</button>
+          <button id="btn-practice" class="btn btn-big">PRACTICE VS AI</button>
+        </div>
+      </div>
+      <aside class="panel parts-panel">
+        <h3 id="parts-panel-title">SELECT A SLOT</h3>
+        <div id="parts-list"></div>
+        <h3>MOBILE SUIT STATS</h3>
+        <div id="stats-panel"></div>
+      </aside>
+    </div>
+    <div id="matchmaking-overlay" class="overlay hidden">
+      <div class="overlay-box">
+        <h2 class="pulse">SEARCHING FOR OPPONENT…</h2>
+        <p class="muted-text">First pilot in queue gets matched with the next.</p>
+        <button id="btn-cancel-queue" class="btn">CANCEL</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- GAME -->
+  <section id="screen-game" class="screen hidden">
+    <canvas id="game-canvas"></canvas>
+    <div id="hud">
+      <div class="hud-top">
+        <div class="fighter-plate left">
+          <div class="fighter-name" id="hud-name-you">YOU</div>
+          <div class="hp-bar"><div id="hp-fill-you" class="hp-fill"></div></div>
+          <div class="round-pips" id="pips-you"></div>
+        </div>
+        <div class="hud-timer" id="hud-timer">99</div>
+        <div class="fighter-plate right">
+          <div class="fighter-name" id="hud-name-opp">OPPONENT</div>
+          <div class="hp-bar"><div id="hp-fill-opp" class="hp-fill"></div></div>
+          <div class="round-pips" id="pips-opp"></div>
+        </div>
+      </div>
+      <div id="hud-announce"></div>
+      <div class="hud-bottom">
+        <div class="boost-wrap">
+          <div class="boost-label">BOOST</div>
+          <div class="boost-bar"><div id="boost-fill" class="boost-fill"></div></div>
+        </div>
+        <div class="controls-hint">WASD move · SHIFT dash · SPACE fly · CLICK shoot · E melee</div>
+      </div>
+      <div id="damage-popups"></div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <div id="results-overlay" class="overlay hidden">
+    <div class="overlay-box results-box">
+      <h2 id="results-title">VICTORY</h2>
+      <p id="results-reason" class="muted-text"></p>
+      <div id="results-rewards"></div>
+      <button id="btn-return-hangar" class="btn btn-primary btn-big">RETURN TO HANGAR</button>
+    </div>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
